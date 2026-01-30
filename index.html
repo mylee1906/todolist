@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Todo List Upgrade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>📅 Smart Todo List</h2>
+
+      <div class="input-row">
+        <input id="taskText" placeholder="Nhập công việc..." />
+        <input id="taskDate" type="date" />
+        <input id="taskTime" type="time" />
+
+        <select id="taskType">
+          <option value="work">💼 Work</option>
+          <option value="study">📚 Study</option>
+          <option value="health">💪 Health</option>
+          <option value="home">🏠 Home</option>
+          <option value="fun">🎮 Fun</option>
+        </select>
+
+        <button onclick="addTask()">Thêm</button>
+      </div>
+
+      <div class="filter">
+        <button onclick="setFilter('all')">Tất cả</button>
+        <button onclick="setFilter('pending')">Chưa xong</button>
+        <button onclick="setFilter('done')">Đã xong</button>
+      </div>
+
+      <div id="taskList"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
